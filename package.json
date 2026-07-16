@@ -1,0 +1,29 @@
+{
+  "name": "jaadex-assignment",
+  "version": "1.0.0",
+  "description": "Backend-only AI Q&A application scaffold using Node.js, Express.js, and CommonJS.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "rag",
+    "backend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.2.3",
+    "@langchain/openai": "^0.5.10",
+    "@langchain/textsplitters": "^0.1.0",
+    "chromadb": "^1.8.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.6.1",
+    "pdf-parse": "^1.1.1",
+    "zod": "^4.4.3"
+  }
+}
